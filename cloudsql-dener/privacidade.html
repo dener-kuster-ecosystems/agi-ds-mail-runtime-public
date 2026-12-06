@@ -6,28 +6,33 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Privacidade — AGI-DS Cloud SQL MCP — ChatGPT Dener</title>
-<meta name="description" content="Política de privacidade do aplicativo pessoal AGI-DS Cloud SQL MCP — ChatGPT Dener.">
+<title>Privacidade — AGI-DS — Integrações de Dener</title>
+<meta name="description" content="Política de privacidade das integrações pessoais AGI-DS de Dener para Cloud SQL e BJI.">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header><div class="brand">AGI-DS <span>Cloud SQL MCP</span></div>
+<header><div class="brand">AGI-DS <span>Integrações de Dener</span></div>
 <nav aria-label="Navegação"><a href="index.html">Aplicativo</a><a aria-current="page" href="privacidade.html">Privacidade</a></nav></header>
 <main id="conteudo" class="document">
 <p class="eyebrow">PRIVACIDADE · AUTORIZAÇÃO INDIVIDUAL</p>
 <h1>Política de Privacidade</h1>
-<p class="lead">Aplicativo AGI-DS Cloud SQL MCP - ChatGPT Dener. Atualização: 19 de outubro de 2026.</p>
+<p class="lead">Aplicativo AGI-DS — Integrações de Dener. Atualização: 6 de dezembro de 2026.</p>
 <section><h2>1. Responsável e finalidade</h2>
-<p>O responsável pelo aplicativo é <strong>Dener Kuster</strong>, contatável em <a href="mailto:denerkuster@gmail.com">denerkuster@gmail.com</a>. Sua finalidade é viabilizar, mediante consentimento Google OAuth individual, o uso pessoal autorizado da integração oficial Google Cloud SQL MCP dentro do ChatGPT, observados os direitos efetivos da conta e os limites do AGI-DS. Não há cadastro público ou oferta de acesso a terceiros.</p></section>
+<p>O responsável pelo aplicativo é <strong>Dener Kuster</strong>, contatável em <a href="mailto:denerkuster@gmail.com">denerkuster@gmail.com</a>. Sua finalidade é viabilizar, mediante consentimento Google OAuth individual, o uso pessoal autorizado da integração oficial Google Cloud SQL MCP dentro do ChatGPT, observados os direitos efetivos da conta e os limites do AGI-DS. Não há cadastro público ou oferta de acesso a terceiros.</p>
+<p>O aplicativo também identifica a integração em implantação do executor BJI V3, na AWS, destinada a consultar a biblioteca jurídica profissional de Dener no Google Drive e apoiar a curadoria jurídica autorizada, mediante consentimento próprio e observância dos controles do AGI-DS.</p></section>
 <section><h2>2. Categorias de informações tratadas</h2>
 <p>No processo de autenticação, o Google pode tratar dados de identificação e autorização da conta, como identificador e e-mail do usuário, permissões consentidas e informações técnicas de autenticação. Em solicitações ao conector, podem ser processados nomes e metadados dos recursos Cloud SQL, comandos autorizados de consulta e respectivos resultados, conforme a ação iniciada. A extensão efetiva do acesso depende das permissões Google IAM e das permissões aplicadas pelo banco de dados.</p>
-<p>O aplicativo OAuth não concede acesso indiscriminado nem altera, por si só, papéis IAM, permissões PostgreSQL, escopos ou dados existentes.</p></section>
+<p>No BJI V3, o escopo solicitado <code>https://www.googleapis.com/auth/drive.readonly</code> autoriza a visualização e o download de todos os arquivos do Drive acessíveis à conta que conceder o consentimento. O executor é concebido para limitar suas operações à biblioteca jurídica 05.03 de Dener e suas categorias elegíveis, com verificações de identidade, origem e permissões; essa guarda da aplicação não reduz o alcance da concessão Google. Dependendo da etapa autorizada, podem ser tratados metadados, versões e, quando a implementação e os direitos permitirem, conteúdo jurídico desses arquivos.</p>
+<p>O consentimento OAuth não altera, por si só, os papéis IAM, permissões PostgreSQL, compartilhamento dos arquivos ou dados existentes. A concessão do escopo de Drive tem a abrangência descrita acima.</p></section>
 <section><h2>3. Utilização, provedores e compartilhamento</h2>
 <p>O fluxo ocorre entre a conta autorizada do titular, a infraestrutura do Google Cloud e o ChatGPT/OpenAI, conforme a integração utilizada. As informações são processadas na medida necessária para autenticar e executar as operações solicitadas. O uso deve preservar a separação dos domínios e titulares do AGI-DS, evitar acesso de terceiros sem autorização e não envolver comercialização de dados, publicidade comportamental ou compartilhamento de credenciais pessoais.</p>
-<p>O tratamento por Google e OpenAI também está sujeito aos respectivos termos e políticas de privacidade, conforme os serviços efetivamente utilizados.</p></section>
+<p>Para o BJI V3, os dados necessários serão tratados entre o Google Drive e a infraestrutura AWS utilizada pelo executor. Componentes de processamento poderão usar serviços da OpenAI nas etapas autorizadas e habilitadas; o conteúdo transmitido dependerá da operação efetiva e dos controles de direitos e confidencialidade. Os dados não são vendidos nem usados para publicidade comportamental.</p>
+<p>O uso e a transferência de informações recebidas das APIs Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, inclusive os requisitos de Uso Limitado.</p>
+<p>O tratamento por Google, AWS e OpenAI também está sujeito aos respectivos termos e políticas de privacidade, conforme os serviços efetivamente utilizados.</p></section>
 <section><h2>4. Segurança e limites</h2>
 <p>O aplicativo utiliza o fluxo OAuth do Google e o controle de permissões do provedor. Tokens, senhas, chaves privadas, resultados de consultas e dados do Cloud SQL não são publicados por estas páginas informativas. Não se solicita ao titular que insira credenciais neste site. O acesso técnico ao conector não substitui autorização para executar alterações administrativas.</p>
+<p>O projeto prevê proteção de credenciais e restrição por identidade e finalidade no executor. A implantação, os testes reais e a verificação das salvaguardas do BJI ainda precisam ser concluídos antes de seu uso produtivo.</p>
 <p>Nenhum mecanismo elimina integralmente riscos de segurança. A proteção das identidades e a observância das permissões do Google Cloud e do PostgreSQL continuam obrigatórias.</p></section>
 <section><h2>5. Conservação de informações</h2>
 <p>Os dados de autenticação, registros de operação e resultados eventualmente tratados pelos provedores estão sujeitos às configurações e políticas de retenção dos serviços utilizados e às obrigações aplicáveis. Este site estático não estabelece armazenamento próprio de tokens, documentos ou conteúdo do banco nem fixa prazo universal de conservação para sistemas externos. Uma revogação não elimina automaticamente registros ou informações preservadas legitimamente.</p></section>
@@ -38,6 +43,6 @@
 <section><h2>8. Alterações</h2>
 <p>Mudanças materiais de finalidade, permissões, público ou compartilhamento exigem avaliação e autorização próprias. A publicação OAuth em produção não constitui aprovação do Google sobre o aplicativo nem amplia os direitos técnicos do titular.</p></section>
 </main>
-<footer><p><a href="index.html">Voltar ao aplicativo</a></p><p>AGI-DS Cloud SQL MCP · Versão informativa 1.0 · 19 de outubro de 2026</p></footer>
+<footer><p><a href="index.html">Voltar ao aplicativo</a></p><p>AGI-DS · Versão informativa 2.0 · 6 de dezembro de 2026</p></footer>
 </body>
 </html>
